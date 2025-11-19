@@ -1,0 +1,153 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #fce4ec; /* สีชมพูอ่อนๆ */
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #e91e63; /* สีชมพูเข้ม */
+    color: #fff;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin: 0.5rem 0 0;
+    font-size: 1.1rem;
+    font-style: italic;
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+}
+
+.controls {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 500px;
+    margin-bottom: 2rem;
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+select, button {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+select {
+    background-color: #fff;
+    cursor: pointer;
+}
+
+button {
+    background-color: #e91e63;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #c2185b;
+}
+
+.result {
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+#outfit-display {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.placeholder {
+    font-style: italic;
+    color: #999;
+}
+
+#outfit-display h2 {
+    font-size: 1.5rem;
+    color: #e91e63;
+    margin: 0 0 1rem;
+}
+
+#outfit-display p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin: 0.5rem 0;
+}
+
+#outfit-display h3 {
+    font-size: 1.2rem;
+    color: #e91e63;
+    margin-top: 1rem;
+    border-bottom: 2px solid #e91e63;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+#outfit-display ul {
+    list-style-type: none; /* เอาจุดนำหน้ารายการออก */
+    padding: 0;
+    margin: 1rem 0 0;
+}
+
+#outfit-display li {
+    font-size: 1rem;
+    background-color: #fce4ec;
+    border-radius: 20px;
+    padding: 0.5rem 1rem;
+    margin-bottom: 0.5rem;
+    display: inline-block;
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 1rem;
+    background-color: #333;
+    color: #fff;
+    margin-top: auto;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ชุดวันนี้</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/20210831_133119.png">
+</head>
+<body>
+    <header>
+        <h1>วันนี้จะใส่ชุดอะไรดี</h1>
+        <p>จัดชุดที่ใช่ในสไตล์ที่เป็นคุณ</p>
+    </header>
+
+    <main>
+        <section class="controls">
+            <div class="input-group">
+                <label for="occasion">เลือกโอกาส:</label>
+                <select id="occasion">
+                    <option value="casual">ไปเที่ยวเล่น</option>
+                    <option value="formal">ไปทำงาน/งานทางการ</option>
+                    <option value="sporty">ไปออกกำลังกาย</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="color">เลือกโทนสี:</label>
+                <select id="color">
+                    <option value="any">โทนสีใดก็ได้</option>
+                    <option value="warm">โทนสีอบอุ่น (แดง, ส้ม)</option>
+                    <option value="cool">โทนสีเย็น (น้ำเงิน, เขียว)</option>
+                    <option value="neutral">โทนสีกลาง (ขาว, ดำ, เทา)</option>
+                </select>
+            </div>
+            
+            <button id="generateBtn">สุ่มชุดแฟชั่น</button>
+        </section>
+
+        <section class="result">
+            <div id="outfit-display">
+                <p class="placeholder">กดปุ่มเพื่อรับคำแนะนำชุดแฟชั่น</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; จัดทำโดย : นายภานุวัฒน์ อวดดี รหัส 6740144118. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
